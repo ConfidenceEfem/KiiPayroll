@@ -1,0 +1,556 @@
+.app-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 24px 80px;
+}
+
+/* ---------------- top bar ---------------- */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.brand-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand h1 {
+  font-size: 19px;
+}
+
+.brand .tagline {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+.wallet-pill {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule-strong);
+  padding: 7px 12px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wallet-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--teal);
+}
+
+/* ---------------- tabs ---------------- */
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 22px;
+  background: var(--rule);
+  padding: 4px;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+.tab-btn {
+  border: none;
+  background: transparent;
+  padding: 9px 18px;
+  border-radius: 7px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: var(--paper-raised);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(22, 26, 35, 0.08);
+}
+
+/* ---------------- buttons ---------------- */
+
+.btn {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 13.5px;
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: filter 0.12s ease, transform 0.12s ease;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: #2a1c05;
+}
+.btn-primary:not(:disabled):hover {
+  filter: brightness(1.06);
+}
+
+.btn-secondary {
+  background: var(--teal);
+  color: white;
+}
+.btn-secondary:not(:disabled):hover {
+  filter: brightness(1.08);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--rule-strong);
+  color: var(--ink);
+}
+.btn-ghost:not(:disabled):hover {
+  background: var(--paper-raised);
+}
+
+.btn-block {
+  width: 100%;
+  justify-content: center;
+}
+
+/* ---------------- cards ---------------- */
+
+.card {
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 16px 20px 14px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.card-header h2 {
+  font-size: 16px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+/* ---------------- forms ---------------- */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field.span-2 {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.field input,
+.field select {
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 9px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--teal);
+}
+
+.field .hint {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+}
+
+.form-actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ---------------- banners ---------------- */
+
+.banner {
+  padding: 12px 16px;
+  border-radius: 9px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.banner-error {
+  background: var(--rust-soft);
+  color: #6b2616;
+  border: 1px solid #e3b6a4;
+}
+
+.banner-info {
+  background: var(--teal-soft);
+  color: #103f3c;
+  border: 1px solid #aed8d3;
+}
+
+.banner-gold {
+  background: var(--gold-soft);
+  color: #5c3f10;
+  border: 1px solid #ddbb78;
+}
+
+/* ---------------- balances row ---------------- */
+
+.balances-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.balance-card {
+  flex: 1;
+  min-width: 140px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 13px 14px;
+  background: var(--paper);
+}
+
+.balance-card .amount {
+  font-family: var(--font-mono);
+  font-size: 19px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.balance-card .label {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---------------- currency chips ---------------- */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.chip-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.chip-0 {
+  background: var(--teal-soft);
+  color: #103f3c;
+}
+.chip-0 .chip-dot {
+  background: var(--teal);
+}
+
+.chip-1 {
+  background: var(--gold-soft);
+  color: #5c3f10;
+}
+.chip-1 .chip-dot {
+  background: var(--gold);
+}
+
+.chip-2 {
+  background: #e3dcf3;
+  color: #3a2a5e;
+}
+.chip-2 .chip-dot {
+  background: #6f4fb0;
+}
+
+.chip-default {
+  background: var(--rule);
+  color: var(--ink-soft);
+}
+.chip-default .chip-dot {
+  background: var(--ink-soft);
+}
+
+/* ---------------- ledger table ---------------- */
+
+.ledger {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ledger th {
+  text-align: left;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+  font-weight: 600;
+  padding: 0 14px 10px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.ledger td {
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 13.5px;
+  vertical-align: middle;
+}
+
+.ledger tr:last-child td {
+  border-bottom: none;
+}
+
+.ledger tr.row-due {
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+
+.ledger tr.row-inactive {
+  opacity: 0.5;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 7px;
+}
+
+.status-dot.due {
+  background: var(--gold);
+}
+.status-dot.scheduled {
+  background: var(--teal);
+}
+.status-dot.inactive {
+  background: var(--ink-soft);
+}
+
+.employee-name {
+  font-weight: 600;
+}
+
+.employee-sub {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  margin-top: 2px;
+}
+
+.row-actions {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  border: 1px solid var(--rule-strong);
+  background: var(--paper-raised);
+  border-radius: 6px;
+  font-size: 11.5px;
+  padding: 5px 9px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+
+.icon-btn:hover {
+  background: var(--paper);
+}
+
+/* ---------------- payment feed (ledger entries) ---------------- */
+
+.feed {
+  display: flex;
+  flex-direction: column;
+}
+
+.feed-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--rule-strong);
+}
+
+.feed-item:last-child {
+  border-bottom: none;
+}
+
+.feed-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feed-mark {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--teal-soft);
+  color: var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.feed-amount {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 13.5px;
+}
+
+.feed-time {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+}
+
+/* ---------------- empty state ---------------- */
+
+.empty-state {
+  text-align: center;
+  padding: 36px 20px;
+  color: var(--ink-soft);
+}
+
+.empty-state .glyph {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* ---------------- connect screen ---------------- */
+
+.connect-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.connect-screen h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.connect-screen p {
+  color: var(--ink-soft);
+  max-width: 420px;
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+/* ---------------- payroll address strip ---------------- */
+
+.address-strip {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 9px 13px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
